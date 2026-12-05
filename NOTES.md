@@ -1,7 +1,7 @@
-Raiders '78 1.0.0, the first release.
+Raiders '78 1.0.1, fixes and accuracy update.
 
-- The 1978 arcade invaders game, rule for rule: the rippling rack, the four-note march, original bomb patterns and the 300-point mothership trick.
-- Home '80 rules and game switches, Endless, Time Attack, Daily Challenge, Survival, Power-ups and Practice.
-- Seven skins with CRT scanlines, curve, glow and phosphor trails; cabinet artwork when the phone is sideways.
-- Two players taking turns or together, game controllers, arcade high scores, replays, 46 achievements and statistics.
-- No internet permission, no adverts, no tracking. Android 10 or later.
+- Cannon starts at the left edge and the game opens with PLAY PLAYER<1> before the rack draws in, as in the arcade.
+- Mothership scores follow the arcade shot table exactly; a due mothership is no longer lost when you die.
+- Practice no longer ends when the raiders land; two-player hand-over shows GAME OVER PLAYER<n>.
+- Pause stops the music; rotating mid-game and tilt in landscape fixed; saved games kept safely.
+- Daily Challenge is the same for everyone; small layout fixes; privacy policy link in About.
