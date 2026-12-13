@@ -12,11 +12,41 @@
 
 Raiders '78 plays exactly like the 1978 arcade invaders game: the same rules, timings, scoring and mothership trick, with its own original artwork and sound. Add seven skins, CRT effects, modern modes, two players, high scores, achievements and replays. No internet permission and no adverts.
 
-- Classic plays exactly like the arcade: the rippling rack, the four-note march, original bomb patterns and timings, and the 300-point mothership on shot 23
-- Home '80 rules and game switches, Endless, Time Attack, Daily Challenge, Survival, Power-ups and Practice
-- Seven skins with CRT scanlines, curve, glow and phosphor trails
-- Two players taking turns or together, game controllers, arcade high scores, replays and 46 achievements
-- No internet permission, no adverts, no tracking
+### The original game
+
+- **Arcade '78 rules:** 55 raiders in a rack that moves one raider per tick, exactly as the cabinet did, speeding up as the rack thins out.
+- **Original timings:** The 60-tick game clock, march tempo, bomb speeds, reload rates and mothership timer all follow the arcade.
+- **The 300 trick:** The mothership scores by shot count: shot 23, then every 15th, pays 300.
+- **Three bomb types:** Each falls in its own pattern, and bombs can be shot down.
+- **Shields and ground:** Shields wear away pixel by pixel, and bombs leave holes in the ground line.
+- **Cabinet switches:** 3 to 6 cannons, a bonus cannon at 1,000 or 1,500, or none.
+
+### More ways to play
+
+- **Home '80 rules:** The 36-raider home version, with moving shields, zigzag bombs, fast bombs, invisible raiders and a wide cannon.
+- **Modern modes:** Endless, Time Attack, Survival and Power-ups, kept apart from Classic.
+- **Daily Challenge:** Two twists, the same for everyone each day, with a streak to keep.
+- **Two players:** Take turns as in the arcades, or play together on one phone.
+- **Practice:** Choose a wave, slow the game down and count your shots.
+- **Difficulty:** Easy, Authentic, Hard or Custom, each with its own score table.
+
+### Make it yours
+
+- **Seven skins:** Arcade overlay strips, black and white, living-room TV, neon vector, synthwave, pocket LCD and clean modern.
+- **CRT effects:** Scanlines, screen curve, glow, phosphor trails and glass reflection, each adjustable.
+- **Cabinet artwork:** Side panels when you turn the phone sideways.
+- **Sound:** Synthesised in the style of the cabinet, plus an optional soundtrack for the modern modes.
+- **Controls:** Slide strip, buttons, tilt, Bluetooth or USB game controllers, left-handed layout, vibration.
+- **Opening screen:** A tube powers on and a swarm of raiders flies in to form the logo.
+
+### Scores and more
+
+- **Arcade high scores:** Enter your initials. Top ten for every mode, rules set and difficulty.
+- **Replays:** Watch your best games again, at 1x, 2x or 4x.
+- **46 achievements:** Some unlock new skins as you play.
+- **Statistics:** Accuracy, raiders by row, motherships, 300-point hits, streaks and time played.
+- **Save and continue later:** Pause any time and pick the game up again later.
+- **Accessibility:** Colour-blind colours, high contrast, reduced flashing and large controls.
 
 ## Download the Raiders '78 APK
 
