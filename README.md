@@ -26,7 +26,7 @@ Raiders '78 plays exactly like the 1978 arcade invaders game: the same rules, ti
 - **Home '80 rules:** The 36-raider home version, with moving shields, zigzag bombs, fast bombs, invisible raiders and a wide cannon.
 - **Modern modes:** Endless, Time Attack, Survival and Power-ups, kept apart from Classic.
 - **Daily Challenge:** Two twists, the same for everyone each day, with a streak to keep.
-- **Two players:** Take turns as in the arcades, or play together on one phone.
+- **Two players:** Take turns as in the arcades, or play together on one phone, with your number under your cannon.
 - **Practice:** Choose a wave, slow the game down and count your shots.
 - **Difficulty:** Easy, Authentic, Hard or Custom, each with its own score table.
 
@@ -41,7 +41,7 @@ Raiders '78 plays exactly like the 1978 arcade invaders game: the same rules, ti
 
 ### Scores and more
 
-- **Arcade high scores:** Enter your initials. Top ten for every mode, rules set and difficulty.
+- **Arcade high scores:** Enter your initials. Top ten for every mode, rules set and difficulty, with separate tables when you change a switch.
 - **Replays:** Watch your best games again, at 1x, 2x or 4x.
 - **46 achievements:** Some unlock new skins as you play.
 - **Statistics:** Accuracy, raiders by row, motherships, 300-point hits, streaks and time played.
